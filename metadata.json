@@ -1,0 +1,6 @@
+{
+  "name": "HEVC Player — 4K HDR",
+  "description": "Cross-platform 4K HDR and HEVC media player web application with adaptive desktop and mobile touch UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
