@@ -1,10 +1,10 @@
 import { FolderOpen, ListVideo, Pause, Play, WifiOff } from 'lucide-react';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { MediaInspectorModal } from './components/MediaInspectorModal';
-import { PlaylistPanel } from './components/PlaylistPanel';
-import { SettingsModal } from './components/SettingsModal';
-import { TopHeader } from './components/TopHeader';
-import { VideoStage, VideoStageHandle } from './components/VideoStage';
+import { MediaInspectorModal } from './MediaInspectorModal';
+import { PlaylistPanel } from './PlaylistPanel';
+import { SettingsModal } from './SettingsModal';
+import { TopHeader } from './TopHeader';
+import { VideoStage, VideoStageHandle } from './VideoStage';
 import {
   classifyResolutionTier,
   computeAspectRatio,
@@ -13,8 +13,8 @@ import {
   formatFileSize,
   isImageFile,
   isVideoFile,
-} from './data/demoTracks';
-import { useLaunchQueue, useOnlineStatus } from './hooks/usePWA';
+} from './demoTracks';
+import { useLaunchQueue, useOnlineStatus } from './usePWA';
 import {
   AspectFitMode,
   AudioEqBands,
@@ -29,9 +29,9 @@ import {
   SubtitleSettings,
   SubtitleTrack,
   VisualAdjustments,
-} from './types/media';
-import { AUDIO_PROFILES, DEFAULT_AUDIO_SETTINGS } from './utils/audioEngine';
-import { parseSubtitleFile } from './utils/subtitles';
+} from './media';
+import { AUDIO_PROFILES, DEFAULT_AUDIO_SETTINGS } from './audioEngine';
+import { parseSubtitleFile } from './subtitles';
 
 const SETTINGS_STORAGE_KEY = 'hevc_player_settings_v2';
 const PLAYBACK_STORAGE_KEY = 'hevc_player_playback_v2';
